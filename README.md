@@ -9,12 +9,13 @@ I currently work in CBRNE AI red teaming while pursuing a Master's in Computer S
 
 ## Research Interests
 
-- CBRNE AI misuse prevention
-- Frontier model safety and adversarial evaluation
-- AI safeguards and threat modeling
-- Security of retrieval-augmented generation (RAG) systems
-- Evaluation methodologies and quality assurance
-- Operational feasibility and risk assessment
+- CBRNE AI red teaming and adversarial evaluation
+- AI misuse prevention and safeguard effectiveness
+- Frontier model safety and security
+- Operationally informed threat modeling
+- Prompt injection and safety-critical RAG security
+- Evaluation methodology and quality assurance
+- AI risk assessment and assurance
 
 ## Current Research
 
