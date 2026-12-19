@@ -35,10 +35,17 @@ Independent research investigating indirect prompt injection, information integr
 - Local LLM deployment and inference using Ollama
 - Machine learning and artificial intelligence
 
-## Selected Projects
+## Selected Technical Projects
 
-- [AI Prompt Risk Scanner](https://github.com/seanmccraney/ai-prompt-risk-scanner) — Explainable, rule-based AI prompt risk assessment.
-- [Isotope Decay Explorer](https://github.com/seanmccraney/isotope-decay-explorer) — Python-based scientific computing utility.
+- **[ERG-Sec](https://seanmccraney.github.io/research/)** — Independent research into information integrity and layered defenses in safety-critical AI systems. In development.
+- **[AI Prompt Risk Scanner](https://github.com/seanmccraney/ai-prompt-risk-scanner)** — Explainable, rule-based prompt risk assessment.
+- **LLM Safety Evaluation Toolkit** — Tooling for structured and repeatable AI safety evaluations.
+- **CBRNE-Eval** — Domain-specific AI safety evaluation research prototype.
+- **[Isotope Decay Explorer](https://github.com/seanmccraney/isotope-decay-explorer)** — Python-based scientific computing utility.
+
+## Research Website
+
+[seanmccraney.github.io](https://seanmccraney.github.io)
 
 ## Research Mission
 
