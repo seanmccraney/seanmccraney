@@ -24,12 +24,15 @@ Independent research investigating indirect prompt injection, information integr
 
 ## Technical Focus
 
-- Python and SQL
-- Machine learning and large language models
-- Local model deployment and inference
-- AI evaluation frameworks
-- Retrieval-augmented generation
-- Security engineering and risk management
+- AI red teaming and adversarial model evaluation
+- LLM safety testing and evaluation frameworks
+- CBRNE threat modeling and operational risk assessment
+- AI safeguards and defensive security controls
+- Prompt injection and RAG security
+- Evaluation scoring, benchmarking, and quality assurance
+- Python, SQL, and Git
+- Local LLM deployment and inference using Ollama
+- Machine learning and artificial intelligence
 
 ## Selected Projects
 
